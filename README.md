@@ -20,6 +20,7 @@ Rscript -e "renv::install()"
 Then, in your R console run:
 
 ```r
+renv::activate()
 renv::restore()
 ```
 
