@@ -9,7 +9,8 @@ The goal of renv_example is to give a very basic example of a project using
 
 ## Setup
 
-To set up `{renv}` and the R environment in this repo, run the following
+To set up `{renv}` and the R environment in this repo, you can open the project
+in RStudio, which will automatically setup `{renv}` for you. Alternatively, run the following
 commands in your terminal:
 
 ```bash
